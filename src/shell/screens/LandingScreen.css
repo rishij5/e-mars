@@ -1,0 +1,68 @@
+.landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--s-4);
+}
+
+.landing__card {
+  width: 100%;
+  max-width: 420px;
+  padding: var(--s-8) var(--s-6);
+  text-align: center;
+}
+
+.landing__title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  letter-spacing: 0.08em;
+  color: var(--neon);
+  text-shadow: var(--glow-neon);
+}
+
+.landing__subtitle {
+  margin: var(--s-3) 0 var(--s-6);
+  color: var(--text-mid);
+}
+
+.landing__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.landing__actions > .btn {
+  width: 100%;
+}
+
+.landing__divider {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  color: var(--text-lo);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.landing__divider::before,
+.landing__divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--bg-3);
+}
+
+.landing__join {
+  display: flex;
+  gap: var(--s-3);
+}
+
+.landing__join .input {
+  flex: 1;
+  min-width: 0;
+}
+
+.landing__join .btn {
+  flex-shrink: 0;
+}
